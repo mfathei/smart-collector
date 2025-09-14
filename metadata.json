@@ -1,0 +1,5 @@
+{
+  "name": "المحصل الذكي (Smart Collector)",
+  "description": "A React-based web application mimicking a mobile POS system for charitable donations, based on provided UI screenshots. It allows users to manage donations for various projects and sponsorships.",
+  "requestFramePermissions": []
+}
